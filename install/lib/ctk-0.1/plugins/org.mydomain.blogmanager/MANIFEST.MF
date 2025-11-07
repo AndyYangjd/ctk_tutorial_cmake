@@ -1,0 +1,9 @@
+Plugin-SymbolicName: org.mydomain.blogmanager
+Plugin-ActivationPolicy: eager
+Plugin-Category: ui
+Plugin-ContactAddress: https://github.com/myhhub
+Plugin-Description: A plugin for publish blog
+Plugin-Name: Blog Manager
+Require-Plugin: org.commontk.eventadmin
+Plugin-Vendor: myh
+Plugin-Version: 1.0.0

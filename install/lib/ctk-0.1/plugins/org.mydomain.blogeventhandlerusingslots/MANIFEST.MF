@@ -1,0 +1,9 @@
+Plugin-SymbolicName: org.mydomain.blogeventhandlerusingslots
+Plugin-ActivationPolicy: eager
+Plugin-Category: ui
+Plugin-ContactAddress: https://github.com/Waleon
+Plugin-Description: A plugin for publish blog using slots
+Plugin-Name: Blog Manager Using Slots
+Require-Plugin: org.commontk.eventadmin
+Plugin-Vendor: Waleon
+Plugin-Version: 1.0.0

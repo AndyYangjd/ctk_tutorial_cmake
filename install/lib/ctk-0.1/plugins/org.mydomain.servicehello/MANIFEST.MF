@@ -1,0 +1,8 @@
+Plugin-SymbolicName: org.mydomain.servicehello
+Plugin-ActivationPolicy: eager
+Plugin-Category: user_packages
+Plugin-ContactAddress: http://commontk.org
+Plugin-Description: Test plugin for framework
+Plugin-Name: hello package
+Plugin-Vendor: CommonTK
+Plugin-Version: 0.1

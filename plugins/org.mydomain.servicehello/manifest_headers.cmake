@@ -1,0 +1,8 @@
+﻿set(Plugin-ActivationPolicy "eager")
+#set(Plugin-SymbolicName "org.mydomain.servicehello")
+set(Plugin-Name "hello package")
+set(Plugin-Version "0.1")
+set(Plugin-Description "Test plugin for framework")
+set(Plugin-Vendor "CommonTK")
+set(Plugin-ContactAddress "http://commontk.org")
+set(Plugin-Category "user_packages")

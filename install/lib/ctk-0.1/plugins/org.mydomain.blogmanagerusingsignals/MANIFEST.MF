@@ -1,0 +1,9 @@
+Plugin-SymbolicName: org.mydomain.blogmanagerusingsignals
+Plugin-ActivationPolicy: eager
+Plugin-Category: ui
+Plugin-ContactAddress: https://github.com/Waleon
+Plugin-Description: A plugin for publish blog using signals
+Plugin-Name: Blog Manager Using Signals
+Require-Plugin: org.commontk.eventadmin
+Plugin-Vendor: Waleon
+Plugin-Version: 1.0.0
