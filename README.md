@@ -1,6 +1,7 @@
 # ctk_tutorial_cmake
 
-This repo is a tutorial for CTK Plugin Framework.
+This repo is a tutorial for CTK Plugin Framework, and the most of code is refer from https://github.com/myhhub/CTK-project.git.
+Thanks a lot for this.
 
 The main content contains below:
 
@@ -27,6 +28,7 @@ ctk_tutorial_cmake
 |---hello_ctk: the hello world demo,which load and start the hello service and call the sayHello service
 |---event_ctk: the eventAdmin demo, which test the plugin communications between blogmanager and blogeventhandler
 |---event_listener: the service listener, which will register the framework/plug/service/ callback function
+|---service_tracker: test the org.mydomain.log and org.mydomain.login plugins, which will call login service.
 |
 |---plugins: all plugins which will be called
 |   |
@@ -36,6 +38,9 @@ ctk_tutorial_cmake
 |   |---org.mydomain.blogmanager: the event publisher which the info generator
 |   |---org.mydomain.blogeventhandlerusingslots: the event subscriber with Qt-Slots which is map to blogmanager
 |   |---org.mydomain.blogmanagerusingsignals: the event publisher with Qt-Signals which the info generator
+|   |
+|   |---org.mydomain.log: the log plugin which suppply the log-service
+|   |---org.mydomain.login: supply the login serivce which depends on log-serivce
 |
 ```
 

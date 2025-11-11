@@ -1,0 +1,8 @@
+Plugin-SymbolicName: org.mydomain.login
+Plugin-ActivationPolicy: eager
+Plugin-Category: log
+Plugin-ContactAddress: https://github.com/myhhub
+Plugin-Description: A plugin for login
+Plugin-Name: LogIn
+Plugin-Vendor: myh
+Plugin-Version: 1.0.0

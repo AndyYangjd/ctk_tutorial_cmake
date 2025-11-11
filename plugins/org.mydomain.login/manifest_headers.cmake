@@ -1,0 +1,7 @@
+﻿set(Plugin-ActivationPolicy "eager")
+set(Plugin-Name "LogIn")
+set(Plugin-Version "1.0.0")
+set(Plugin-Description "A plugin for login")
+set(Plugin-Vendor "myh")
+set(Plugin-ContactAddress "https://github.com/myhhub")
+set(Plugin-Category "log")

@@ -42,16 +42,20 @@ set(plugins
         plugins/org.mydomain.blogeventhandler:ON
         plugins/org.mydomain.blogeventhandlerusingslots:ON
         plugins/org.mydomain.blogmanagerusingsignals:ON
+        plugins/org.mydomain.log:ON
+        plugins/org.mydomain.login:ON
 )
 
 include_directories(plugins/org.mydomain.servicehello)
-
+include_directories(plugins/org.mydomain.log)
+include_directories(plugins/org.mydomain.login)
 
 ctkMacroSetupPlugins(${plugins})
 
 add_subdirectory(hello_ctk)
 add_subdirectory(event_ctk)
 add_subdirectory(event_listener)
+add_subdirectory(service_tracker)
 
 if (WIN32 AND NOT DEFINED CMAKE_TOOLCHAIN_FILE)
     set(DEBUG_SUFFIX)
