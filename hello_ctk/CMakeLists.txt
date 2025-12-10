@@ -3,9 +3,9 @@ project(hello_ctk)
 
 add_executable(hello_ctk main.cpp)
 target_link_libraries(hello_ctk
-        Qt5::Core
-        Qt5::Gui
-        Qt5::Widgets
+        Qt6::Core
+        Qt6::Gui
+        Qt6::Widgets
         CTKCore
         CTKPluginFramework
 )

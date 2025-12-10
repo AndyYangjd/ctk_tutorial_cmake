@@ -3,9 +3,9 @@ project(service_tracker)
 
 add_executable(service_tracker main.cpp)
 target_link_libraries(service_tracker
-        Qt5::Core
-        Qt5::Gui
-        Qt5::Widgets
+        Qt6::Core
+        Qt6::Gui
+        Qt6::Widgets
         CTKCore
         CTKPluginFramework
 )

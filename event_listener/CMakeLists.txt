@@ -5,9 +5,9 @@ add_executable(event_listener
         main.cpp
         event_listener.cpp)
 target_link_libraries(event_listener
-        Qt5::Core
-        Qt5::Gui
-        Qt5::Widgets
+        Qt6::Core
+        Qt6::Gui
+        Qt6::Widgets
         CTKCore
         CTKPluginFramework
 )

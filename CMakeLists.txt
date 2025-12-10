@@ -11,18 +11,20 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
-set(CMAKE_PREFIX_PATH "C:/Qt5/5.15.2/msvc2019_64")
+set(CMAKE_PREFIX_PATH "C:/Qt/6.8.3/msvc2022_64")
 
-find_package(Qt5 COMPONENTS
+find_package(Qt6 COMPONENTS
         Core
         Gui
         Widgets
+        Core5Compat
+        StateMachine
         Concurrent
         Sql
         REQUIRED)
 
 
-set(CTK_DIR "${CMAKE_SOURCE_DIR}/3rdparty/ctk/lib/ctk-0.1/CMake/")
+set(CTK_DIR "${CMAKE_SOURCE_DIR}/3rdparty/ctk_qt6/lib/ctk-0.1/CMake/")
 find_package(CTK REQUIRED)
 include_directories(${CTK_INCLUDE_DIRS})
 
@@ -50,6 +52,7 @@ include_directories(plugins/org.mydomain.servicehello)
 include_directories(plugins/org.mydomain.log)
 include_directories(plugins/org.mydomain.login)
 
+set(CTK_DGRAPH_EXECUTABLE "C:/clion_ws/CTK/build/Utilities/DGraph/Debug/DGraph.exe")
 ctkMacroSetupPlugins(${plugins})
 
 add_subdirectory(hello_ctk)
@@ -63,7 +66,7 @@ if (WIN32 AND NOT DEFINED CMAKE_TOOLCHAIN_FILE)
         set(DEBUG_SUFFIX "d")
     endif ()
 
-    set(QT_INSTALL_PATH "C:/Qt5/5.15.2/msvc2019_64")
+    set(QT_INSTALL_PATH "C:/Qt/6.8.3/msvc2022_64")
     if (NOT EXISTS "${QT_INSTALL_PATH}/bin")
         set(QT_INSTALL_PATH "${QT_INSTALL_PATH}/..")
         if (NOT EXISTS "${QT_INSTALL_PATH}/bin")

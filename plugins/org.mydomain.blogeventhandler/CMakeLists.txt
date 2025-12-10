@@ -4,6 +4,7 @@ set(PLUGIN_export_directive "org_mydomain_blogeventhandler_EXPORT")
 
 set(PLUGIN_SRCS
         ${CMAKE_CURRENT_SOURCE_DIR}/blog_event_handler_activator.cpp
+        ${CMAKE_CURRENT_SOURCE_DIR}/blog_event_handler.cpp
 )
 
 set(PLUGIN_MOC_SRCS
